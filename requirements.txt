@@ -1,0 +1,55 @@
+# Environmental Data Science Projects - Requirements
+
+# Data manipulation
+pandas>=1.3.0
+numpy>=1.21.0
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+plotly>=5.0.0
+
+# Machine Learning
+scikit-learn>=1.0.0
+xgboost>=1.5.0
+catboost>=1.0.0
+
+# Deep Learning
+tensorflow>=2.8.0
+keras>=2.8.0
+
+# Statistical analysis
+scipy>=1.7.0
+statsmodels>=0.13.0
+
+# Jupyter environment
+jupyter>=1.0.0
+notebook>=6.4.0
+ipykernel>=6.0.0
+ipython>=7.20.0
+
+# Time series
+pmdarima>=1.8.0
+
+# Utilities
+tqdm>=4.60.0
+python-dateutil>=2.8.0
+
+# Optional: Geospatial libraries
+# geopandas>=0.10.0
+# rasterio>=1.2.0
+# shapely>=1.8.0
+# fiona>=1.8.0
+# pyproj>=3.2.0
+
+# Optional: Advanced visualization
+# folium>=0.12.0
+# geoplot>=0.5.0
+
+# Optional: Satellite data processing
+# earthpy>=0.9.0
+# sentinelsat>=1.1.0
+
+# Optional: Interactive dashboards
+# dash>=2.0.0
+# streamlit>=1.0.0
